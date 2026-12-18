@@ -1,0 +1,587 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+/* Header Principale */
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background-color: rgba(18, 18, 18, 0.96);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #fff;
+}
+
+.logo span {
+    color: #d4af37;
+}
+
+.top-bar nav {
+    display: flex;
+    gap: 25px;
+}
+
+.top-bar nav a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    transition: color 0.3s;
+}
+
+.top-bar nav a:hover {
+    color: #d4af37;
+}
+
+/* Banner Hero */
+.banner {
+    min-height: 75vh;
+    background: linear-gradient(to right, #121212 38%, rgba(18,18,18,0.45)), 
+                url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1600&q=80') center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px 8%;
+}
+
+.tag {
+    color: #d4af37;
+    font-size: 0.85rem;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.banner h1 {
+    font-size: 3.6rem;
+    color: #fff;
+    max-width: 650px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.banner p {
+    max-width: 520px;
+    color: #ccc;
+    font-size: 1.1rem;
+    margin-bottom: 35px;
+}
+
+.cta-group {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-gold {
+    background-color: #d4af37;
+    color: #121212;
+    padding: 14px 32px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: opacity 0.3s;
+}
+
+.btn-gold:hover {
+    opacity: 0.9;
+}
+
+.btn-outline {
+    border: 1px solid #d4af37;
+    color: #d4af37;
+    padding: 14px 32px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.btn-outline:hover {
+    background-color: #d4af37;
+    color: #121212;
+}
+
+/* Sezione Storia & Team */
+.story-section {
+    padding: 80px 8%;
+    background-color: #151515;
+}
+
+.story-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 60px;
+}
+
+.story-text {
+    flex: 1.2;
+}
+
+.section-subtitle {
+    color: #d4af37;
+    font-size: 0.85rem;
+    letter-spacing: 2.5px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.story-text h2 {
+    font-size: 2.4rem;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.story-text p {
+    color: #bbb;
+    margin-bottom: 15px;
+    font-size: 1.02rem;
+}
+
+.story-image {
+    flex: 1;
+}
+
+.story-image img {
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid #2e2e2e;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+.team-wrapper h3 {
+    font-size: 1.7rem;
+    color: #fff;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.team-card {
+    background-color: #1c1c1c;
+    padding: 25px;
+    border-radius: 8px;
+    border-top: 3px solid #d4af37;
+}
+
+.team-card .role {
+    font-size: 0.8rem;
+    color: #d4af37;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.team-card h4 {
+    font-size: 1.3rem;
+    color: #fff;
+    margin: 6px 0 12px;
+}
+
+.team-card p {
+    color: #999;
+    font-size: 0.92rem;
+}
+
+/* Filosofia */
+.concept-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 60px 8%;
+    background-color: #1a1a1a;
+    border-top: 1px solid #262626;
+    border-bottom: 1px solid #262626;
+}
+
+.concept-card h3 {
+    color: #d4af37;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.concept-card p {
+    color: #999;
+    font-size: 0.95rem;
+}
+
+/* Sezione Menu Master & Sotto-Navigazione */
+.menu-master-section {
+    padding: 80px 8%;
+}
+
+.menu-header-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.menu-header-title h2 {
+    font-size: 2.6rem;
+    color: #fff;
+}
+
+/* Barra di navigazione interna del Menu */
+.menu-subnav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    background-color: #1b1b1b;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #2c2c2c;
+    margin-bottom: 50px;
+    position: sticky;
+    top: 72px;
+    z-index: 900;
+}
+
+.menu-subnav a {
+    color: #e0e0e0;
+    text-decoration: none;
+    background-color: #252525;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border: 1px solid transparent;
+    transition: all 0.25s;
+}
+
+.menu-subnav a:hover {
+    border-color: #d4af37;
+    color: #d4af37;
+    background-color: #121212;
+}
+
+.menu-category {
+    margin-bottom: 65px;
+    scroll-margin-top: 150px; /* Evita che l'header copra il titolo al click */
+}
+
+.category-title {
+    font-size: 1.8rem;
+    color: #d4af37;
+    border-bottom: 1px solid #2e2e2e;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 22px;
+}
+
+.pizza-card {
+    background-color: #1e1e1e;
+    border: 1px solid #2e2e2e;
+    padding: 25px;
+    border-radius: 8px;
+    position: relative;
+    transition: border-color 0.3s, transform 0.3s;
+}
+
+.pizza-card:hover {
+    border-color: #d4af37;
+    transform: translateY(-4px);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.card-top h4 {
+    color: #fff;
+    font-size: 1.2rem;
+}
+
+.price {
+    color: #d4af37;
+    font-weight: bold;
+    font-size: 1.15rem;
+    white-space: nowrap;
+}
+
+.pizza-card p {
+    color: #aaa;
+    font-size: 0.92rem;
+}
+
+.badge {
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 3px 10px;
+    background-color: rgba(212, 175, 55, 0.15);
+    color: #d4af37;
+    border-radius: 20px;
+}
+
+.badge.veg {
+    background-color: rgba(76, 175, 80, 0.15);
+    color: #81c784;
+}
+
+.badge.spicy {
+    background-color: rgba(229, 57, 53, 0.18);
+    color: #ff7961;
+}
+
+/* Sezione Mappa e Contatti */
+.location-section {
+    background-color: #181818;
+    padding: 80px 8%;
+    border-top: 1px solid #2a2a2a;
+}
+
+.location-section h2 {
+    font-size: 2.3rem;
+    color: #fff;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.location-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.contact-details {
+    flex: 1;
+}
+
+.contact-details h3 {
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.contact-details h3 span {
+    color: #d4af37;
+}
+
+.address, .hours {
+    font-size: 1.02rem;
+    color: #ccc;
+    margin-bottom: 10px;
+}
+
+.call-box {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: #1e1e1e;
+    border-left: 4px solid #d4af37;
+    border-radius: 6px;
+}
+
+.call-box p {
+    font-size: 0.9rem;
+    color: #aaa;
+    margin-bottom: 12px;
+}
+
+.phone-link {
+    display: inline-block;
+    font-size: 1.35rem;
+    font-weight: bold;
+    color: #121212;
+    background-color: #d4af37;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+.phone-link:hover {
+    background-color: #e5c158;
+    transform: scale(1.03);
+}
+
+/* Rettangolo Google Maps interattivo */
+.map-box {
+    flex: 1;
+    height: 270px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 2px solid #333;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+    transition: all 0.4s ease;
+    position: relative;
+    z-index: 10;
+}
+
+.map-box:hover {
+    height: 410px;
+    transform: scale(1.05);
+    border-color: #d4af37;
+    box-shadow: 0 15px 40px rgba(212, 175, 55, 0.25);
+    z-index: 50;
+}
+
+.map-box iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* Footer Fiscale */
+.modern-footer {
+    background-color: #0a0a0a;
+    padding: 40px 8%;
+    text-align: center;
+    border-top: 1px solid #222;
+}
+
+.footer-brand {
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+.footer-brand span {
+    color: #d4af37;
+}
+
+.fiscal-data {
+    color: #888;
+    font-size: 0.85rem;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.fiscal-data strong {
+    color: #bbb;
+}
+
+.copyright {
+    color: #555;
+    font-size: 0.8rem;
+}
+
+/* =========================================
+   ADATTAMENTO SMARTPHONE (RESPONSIVE)
+   ========================================= */
+@media (max-width: 768px) {
+    .top-bar {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px 5%;
+    }
+
+    .top-bar nav {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .top-bar nav a {
+        font-size: 0.78rem;
+    }
+
+    .banner {
+        min-height: 60vh;
+        text-align: center;
+        align-items: center;
+        background: linear-gradient(rgba(18, 18, 18, 0.86), rgba(18, 18, 18, 0.86)), 
+                    url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80') center/cover;
+    }
+
+    .banner h1 {
+        font-size: 2.3rem;
+    }
+
+    .btn-gold, .btn-outline {
+        width: 100%;
+        text-align: center;
+    }
+
+    .story-container {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    /* Sotto-menu orizzontale scorrevole su telefono */
+    .menu-subnav {
+        top: 88px;
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .menu-subnav a {
+        font-size: 0.8rem;
+        padding: 6px 12px;
+    }
+
+    .menu-category {
+        scroll-margin-top: 180px;
+    }
+
+    .location-wrapper {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .contact-details {
+        text-align: center;
+    }
+
+    .call-box {
+        border-left: none;
+        border-top: 4px solid #d4af37;
+    }
+
+    .phone-link {
+        width: 100%;
+        font-size: 1.15rem;
+    }
+
+    .map-box {
+        height: 280px;
+    }
+
+    .map-box:hover, .map-box:active {
+        height: 380px;
+        transform: none;
+    }
+}
