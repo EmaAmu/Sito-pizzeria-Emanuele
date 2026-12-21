@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prenota un Tavolo | EMANUELE.LAB</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="top-bar">
+        <a href="index.html" class="logo-link"><div class="logo">EMANUELE<span>.LAB</span></div></a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#menu">Il Menu</a>
+            <a href="index.html#info">Contatti</a>
+        </nav>
+    </header>
+
+    <main class="page-wrapper">
+        <div class="form-card">
+            <span class="section-subtitle">RESERVATIONS</span>
+            <h1>Prenota il Tuo Tavolo</h1>
+            <p class="form-intro">Compila i campi qui sotto per inviare la tua richiesta di prenotazione. Ti aspettiamo da Martedì a Domenica, dalle 19:00 alle 23:30.</p>
+
+            <form id="booking-form" action="https://api.web3forms.com/submit" method="POST">
+                
+                <!-- SOSTITUISCI CON LA TUA ACCESS KEY DI WEB3FORMS -->
+                <input type="hidden" name="access_key" value="LA_TUA_ACCESS_KEY_QUI">
+                <input type="hidden" name="subject" value="Nuova Prenotazione Tavolo - EMANUELE.LAB">
+                <input type="hidden" name="from_name" value="Sito EMANUELE.LAB">
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nome">Nome *</label>
+                        <input type="text" id="nome" name="nome" placeholder="Es. Marco" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cognome">Cognome *</label>
+                        <input type="text" id="cognome" name="cognome" placeholder="Es. Rossi" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="data">Data di prenotazione *</label>
+                        <input type="date" id="data" name="data_prenotazione" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="persone">Numero di persone *</label>
+                        <input type="number" id="persone" name="numero_persone" min="1" max="20" placeholder="Es. 4" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="orario">Orario *</label>
+                    <select id="orario" name="orario" required>
+                        <option value="" disabled selected>Seleziona un orario</option>
+                        <option value="19:00">19:00</option>
+                        <option value="19:30">19:30</option>
+                        <option value="20:00">20:00</option>
+                        <option value="20:30">20:30</option>
+                        <option value="21:00">21:00</option>
+                        <option value="21:30">21:30</option>
+                        <option value="22:00">22:00</option>
+                        <option value="22:30">22:30</option>
+                    </select>
+                </div>
+
+                <button type="submit" id="submit-btn" class="btn-gold btn-full">Conferma Prenotazione</button>
+                <a href="index.html" class="back-link">← Torna alla Home</a>
+            </form>
+        </div>
+    </main>
+
+    <footer class="modern-footer">
+        <div class="footer-brand">EMANUELE<span>.LAB</span></div>
+        <p class="copyright">&copy; 2026 EMANUELE.LAB di Emanuele Amuro - P.IVA 02984710348</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
